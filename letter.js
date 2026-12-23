@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-const PLAN=[["question","My question"],["person","Someone who knows more than me"],["places","Places to look"],["make","What I'll make"],["show","Who I'll show, and when"]];
+const PLAN=[["question","My question"],["person","Someone who knows more than me"],["places","Where I'll look"],["make","What I'll make"],["show","Who I'll show, and when"]];
 let plan={};
 try{plan=JSON.parse(sessionStorage.getItem("plan"))||{}}catch{}
 $("#withplan").hidden=!Object.values(plan).some(v=>v.trim());
