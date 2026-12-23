@@ -8,7 +8,7 @@ Plain HTML, CSS and a little JavaScript. No build step, no analytics, nothing to
 - `letter.js`: turns the form into an email.
 - `guide/index.html`: the guide. Each page is a `<section class="page" id="p4">`.
 - `guide/guide.js`: turning pages, the map and the printable plan.
-- `img/`: the chair, and schoolbook drawings by Pearson Scott Foresman, all in the public domain (from Wikimedia Commons).
+- `img/`: the chair from the old site, and schoolbook drawings by Pearson Scott Foresman, which are in the public domain (from Wikimedia Commons).
 - `style.css`: colours are at the top (Sanzo Wada, combination 341).
 - `redefining-problematic-unschooling/`, `what-are-the-origins-of-unexpected/`: essays, at their old addresses.
 - `about/`, `inspirations/`, `blog/`: send old links to the right place.
