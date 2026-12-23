@@ -139,6 +139,7 @@ section[id]{scroll-margin-top:3.6rem}
 #withplan{width:max-content;margin-bottom:.7rem}
 [hidden]{display:none!important}
 .steps li{margin-bottom:.7rem}
+@media (min-width:821px) and (max-width:1240px){.bar{gap:.4rem .9rem;padding-left:2rem;padding-right:3rem}.bar nav{gap:.9rem}.bar label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.bar input::placeholder{color:var(--ink);opacity:.7}.text{padding-top:6rem}}
 @media (max-width:820px){
 body{font-size:1.125rem}
 .page{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
