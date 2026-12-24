@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
-const LAST=17,still=matchMedia("(prefers-reduced-motion: reduce)");
+const LAST=18,still=matchMedia("(prefers-reduced-motion: reduce)");
 const box={get:(k,d)=>{try{return JSON.parse(sessionStorage.getItem(k))??d}catch{return d}},set:(k,v)=>{try{sessionStorage.setItem(k,JSON.stringify(v))}catch{}}};
 let path=box.get("path",[]),flip;
 const here=()=>document.getElementById(location.hash.slice(1)||"cover");
